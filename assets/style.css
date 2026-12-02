@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d111b;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.navbar {
+    height: 70px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #242b3a;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    display: inline-flex;
+    width: 32px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
+    background: #6755e8;
+    border-radius: 9px;
+    margin-right: 8px;
+}
+
+.status {
+    color: #38d996;
+    font-size: 12px;
+    background: #14352d;
+    padding: 8px 13px;
+    border-radius: 20px;
+}
+
+.container {
+    max-width: 850px;
+    padding: 30px 20px;
+    margin: auto;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 10px 40px;
+}
+
+.tag {
+    display: inline-block;
+    color: #a99bff;
+    background: #211e3b;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 7vw, 55px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: #927fff;
+}
+
+.hero p {
+    color: #9da7bb;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.download-card {
+    background: #171e2c;
+    border: 1px solid #2b3447;
+    border-radius: 18px;
+    padding: 25px;
+}
+
+.download-card label {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.input-wrapper {
+    display: flex;
+    gap: 8px;
+    background: #0d1320;
+    border: 1px solid #354056;
+    border-radius: 10px;
+    padding: 7px;
+}
+
+.input-wrapper input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    padding: 12px 8px;
+}
+
+.input-wrapper input::placeholder {
+    color: #748096;
+}
+
+.input-wrapper button {
+    border: none;
+    border-radius: 8px;
+    padding: 0 15px;
+    background: #303b52;
+    color: white;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.btn {
+    border: none;
+    padding: 15px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+}
+
+.video-btn {
+    background: #725ee8;
+}
+
+.audio-btn {
+    background: #29364d;
+}
+
+.btn:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+.loading {
+    text-align: center;
+    padding: 25px 10px 5px;
+    color: #b7c1d3;
+}
+
+.spinner {
+    width: 28px;
+    height: 28px;
+    margin: 0 auto 12px;
+    border: 3px solid #39445a;
+    border-top-color: #927fff;
+    border-radius: 50%;
+    animation: spin .8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.result {
+    background: #101b24;
+    border: 1px solid #28654e;
+    border-radius: 10px;
+    margin-top: 20px;
+    padding: 17px;
+    overflow-wrap: anywhere;
+}
+
+.result h3 {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.result p {
+    color: #aebbd0;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.result a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: #238d64;
+    padding: 12px 18px;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.error {
+    background: #421e29;
+    color: #ff9fae;
+    padding: 14px;
+    border-radius: 9px;
+    margin-top: 18px;
+    font-size: 13px;
+}
+
+.hidden {
+    display: none;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.feature {
+    background: #171e2c;
+    border: 1px solid #293348;
+    padding: 20px 12px;
+    border-radius: 13px;
+    text-align: center;
+}
+
+.feature div {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.feature h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.feature p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #9da7bb;
+}
+
+footer {
+    text-align: center;
+    color: #748096;
+    padding: 30px 10px;
+    font-size: 12px;
+}
+
+@media (max-width: 550px) {
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .hero {
+        padding-top: 45px;
+    }
+
+    .download-card {
+        padding: 18px;
+    }
+
+    .buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
